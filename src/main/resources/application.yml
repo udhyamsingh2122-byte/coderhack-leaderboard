@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/coderhack_leaderboard
+  application:
+    name: coderhack-leaderboard
+
+server:
+  port: 8080
